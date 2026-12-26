@@ -1,0 +1,26 @@
+# Main-model-only repository ignores (exclude raw runs, checkpoints, logs, and paper build sources)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.opencode/
+_tmp_*.sh
+
+# Checkpoints, experiment logs, and cloud staging outputs
+*.pdf
+docs/static/pdfs/
+checkpoints/
+colab_session1_outputs/
+kaggle_*/
+results/
+figures/
+paper/
+scripts/
+
+# Legacy experiment runner scripts and internal notes
+run_ablations_and_figures.py
+run_phase_a3_local.py
+run_tier1_scratch.py
+run_tier2_benchmarks.py
+tests/test_verified_metrics.py
+PROGRESS.md
+RESULTS.md
